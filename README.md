@@ -1,10 +1,24 @@
-- 👋 Hi, I’m Nam Vien.
-- 👀 I’m interested in Data Analysis/Visualization and Machine Learning. 
-- 🌱 I’m currently a Statistics and Data Science senior at UCLA.
-- 💞️ I’m looking to collaborate on relevant work that enhances our skills and potential business. 
-- 📫 You can reach me at nam_vien@yahoo.com
-- 😄 Pronouns: He/him
-- ⚡ Fun fact: I am a trilingual (Cantonese, English, and Vietnamese).
+👋 Hi, I’m Nam Vien!
+
+I’m passionate about understanding users, making sense of complex data, and translating insights into intuitive, scalable experiences. My background blends **statistics, data science, and product thinking**, with applied experience in user ecosystem analysis, prototyping, and cross-functional collaboration.
+
+🎓 **Education:**  
+B.S. in Statistics & Data Science, UCLA
+
+🔍 **Interests:**  
+- Product & user insights  
+- Data analysis and visualization  
+- Machine learning applications  
+- Social platforms, creation tools, and community-centric products  
+
+🤝 **Open to collaborating on:**  
+Projects or opportunities involving data-driven decision-making, user experience research, early product development, or analytical workflows that support real-world impact.
+
+📫 **Contact:**  
+nam_vien@yahoo.com
+
+🌏 **Fun fact:** Trilingual in Cantonese, English, and Vietnamese!
+
 
 <!---
 namvien94/namvien94 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
