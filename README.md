@@ -15,7 +15,7 @@ B.S. in Statistics & Data Science, UCLA
 Projects or opportunities involving data-driven decision-making, user experience research, early product development, or analytical workflows that support real-world impact.
 
 📫 **Contact:**  
-nam_vien@yahoo.com
+namvien394@gmail.com
 
 🌏 **Fun fact:** Trilingual in Cantonese, English, and Vietnamese!
 
