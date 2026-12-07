@@ -52,4 +52,4 @@ Open to Data Analyst, Business Intelligence Analyst, and Junior Data Scientist o
 
 Based in Southern California | Open to Remote Opportunities
 
-[LinkedIn](https://www.linkedin.com/in/namvien/) | [Personal Website](https://namvien.netlify.app/)
+[LinkedIn](https://www.linkedin.com/in/namvien/) | [Personal Website](https://namvien.netlify.app/) | [Résumé (PDF)](https://namvien.netlify.app/resume.pdf)
