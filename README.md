@@ -51,3 +51,5 @@ Experience evaluating institutional records, maintaining data accuracy, and hand
 Open to Data Analyst, Business Intelligence Analyst, and Junior Data Scientist opportunities.
 
 Based in Southern California | Open to Remote Opportunities
+
+[LinkedIn](https://www.linkedin.com/in/namvien/) | [Personal Website](https://namvien.netlify.app/)
