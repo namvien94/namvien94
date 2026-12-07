@@ -1,26 +1,53 @@
-👋 Hi, I’m Nam Vien!
+# Hi, I'm Nam Vien 👋
 
-I’m passionate about understanding users, making sense of complex data, and translating insights into intuitive, scalable experiences. My background blends **statistics, data science, and product thinking**, with applied experience in user ecosystem analysis, prototyping, and cross-functional collaboration.
+**Data Analytics | Applied Data Science**
 
-🎓 **Education:**  
-B.S. in Statistics & Data Science, UCLA
+UCLA Statistics & Data Science Graduate | Python · SQL · Excel · Power BI · Tableau
 
-🔍 **Interests:**  
-- Product & user insights  
-- Data analysis and visualization  
-- Machine learning applications  
-- Social platforms, creation tools, and community-centric products  
+## About Me
 
-🤝 **Open to collaborating on:**  
-Projects or opportunities involving data-driven decision-making, user experience research, early product development, or analytical workflows that support real-world impact.
+I'm a Statistics & Data Science graduate from UCLA with experience in institutional data evaluation, statistical analysis, business intelligence, and machine learning.
 
-📫 **Contact:**  
-namvien394@gmail.com
+I enjoy transforming complex data into actionable insights through data validation, statistical modeling, and interactive visualizations.
 
-🌏 **Fun fact:** Trilingual in Cantonese, English, and Vietnamese!
+Currently seeking entry-level Data Analyst and Junior Data Scientist opportunities.
 
+## Featured Projects
 
-<!---
-namvien94/namvien94 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+| Project | Key Findings & Outcomes | Tools |
+|---|---|---|
+| [A/B Testing: Conversion Rate Analysis](https://github.com/namvien94/ab-testing-conversion-analysis) | Analyzed 114,933 users, identified a 12.14% conversion lift, and detected a sample ratio mismatch requiring further investigation before deployment. | Python, SciPy, Statsmodels |
+| [Banking Transaction Analysis](https://github.com/namvien94/banking-transaction-analysis) | Built an ETL pipeline and analyzed $4.20M in transaction value to identify customer concentration, channel usage, and engagement opportunities. | Python, Pandas, NumPy |
+| [Customer Churn & Revenue Risk Analysis](https://github.com/namvien94/customer-churn-revenue-risk-analysis) | Analyzed 17K customers, identified $148K in churned monthly recurring revenue, and prioritized high-risk customer segments. | Excel, Power Query, DAX, Power BI |
+| [Uber Fare Prediction](https://github.com/namvien94/uber-fare-prediction) | Compared eight regression models and optimized LightGBM to achieve a test RMSE of 3.72. | Python, scikit-learn, XGBoost, LightGBM |
+| [Customer Retention vs. Acquisition](https://github.com/namvien94/customer-retention-vs-acquisition) | Analyzed approximately $30M in revenue and identified customer volume as the primary driver of revenue growth. | SQL, Databricks, Tableau |
+| [HR Analytics & Employee Attrition](https://github.com/namvien94/hr-analytics-employee-attrition) | Analyzed 1,470 employees and identified workforce segments associated with elevated attrition rates. | Power BI, Power Query, DAX |
+
+### Additional Projects
+
+- [Coffee Shop Sales Analysis](https://github.com/namvien94/coffee-shop-sales-analysis) — Excel dashboard analyzing approximately 149K transactions to support staffing, inventory, and sales decisions.
+- [Star Wars Audience Preference Analysis](https://github.com/namvien94/star-wars-audience-preference-analysis) — Python-based survey analysis exploring audience preferences and demographic segmentation.
+
+## Technical Skills
+
+- **Programming & Databases:** Python, SQL, MySQL, PostgreSQL
+- **Data Analysis:** Pandas, NumPy, Excel, Power Query, ETL, Data Cleaning
+- **Statistics:** Hypothesis Testing, A/B Testing, Regression, Experimental Design
+- **Business Intelligence:** Power BI, Tableau, DAX, Power Pivot, Data Modeling
+- **Machine Learning:** scikit-learn, XGBoost, LightGBM, Feature Engineering, Model Evaluation
+- **Data Visualization:** Matplotlib, Seaborn, Folium
+
+## Education & Experience
+
+**University of California, Los Angeles (UCLA)**  
+B.S. in Statistics & Data Science | Minor in Digital Humanities  
+GPA: 3.82 | Class of 2025
+
+**UCLA Undergraduate Admission — Evaluation Assistant**  
+Experience evaluating institutional records, maintaining data accuracy, and handling confidential information under strict deadlines.
+
+## Connect With Me
+
+Open to Data Analyst, Business Intelligence Analyst, and Junior Data Scientist opportunities.
+
+Based in Southern California | Open to Remote Opportunities
